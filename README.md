@@ -24,7 +24,7 @@ I'm a passionate **Enterprise IT Architect, Cloud Strategist & Tech Lead** with 
 
 ### [Basalt](https://github.com/jesdga95/basalt) – Open Source Contributor
 
-Active contributor to **[jesdga95/basalt](https://github.com/jesdga95/basalt)** with multiple merged pull requests ([view my PRs](https://github.com)). Contributing features, improvements, and bug fixes to the open-source ecosystem alongside my enterprise architecture work.
+Active contributor to **[jesdga95/basalt](https://github.com/jesdga95/basalt)**. Contributing features, improvements, and bug fixes to the open-source ecosystem alongside my enterprise architecture work.
 
 ### Project "Unity" – Core Banking Platform Merger (Deutsche Bank / Postbank)
 
