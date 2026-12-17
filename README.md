@@ -7,14 +7,14 @@ I'm a passionate **Enterprise IT Architect, Cloud Strategist & Tech Lead** with 
 - 🌱 Currently: **Creating Advanced AI & LLM Enterprise Architectures**
 - 🔭 Working on: **Enterprise Cloud Strategy, Zero-Trust Security & Platform Engineering in the FinTech sector**
 - 🤝 Contributing to: Open-source projects like **[Basalt](https://github.com/jesdga95/basalt)** 
-- 🌍 Languages: **Java, TypeScript, JavaScript, Node.js, SQL — as well as German, English, Turkish, elementary Spanish, and elementary Vulcan (`Vulkanisch`)**
+- 🌍 Languages: **C, C++, Java, TypeScript, JavaScript, Node.js, SQL — as well as German, English, Turkish, elementary Spanish, and elementary Vulcan (`Vulkanisch`)**
 - 📫 How to reach me: **emre@guerkan.net**
 - ⚡ Fun fact: **I co-authored an IEEE PERCOM research paper on ambient visualizations of context information — and I speak a little Vulcan!**
 
 ## My Skills 🧠
 
 - **Cloud & Orchestration:** Kubernetes, OpenShift, Docker, Helm, AWS, Google Cloud (GCP), Firebase, Azure DevOps
-- **Backend & Microservices:** Java, Spring Boot, Node.js, REST APIs, Microservices Architecture
+- **Backend & Microservices:** Java, Spring Boot, Node.js, C, C++, REST APIs, Microservices Architecture
 - **Frontend & Microfrontends:** TypeScript, JavaScript, Angular, React, Web Components
 - **API Management & Security:** Apigee, OAuth2, Zero-Trust Security, Enterprise Architecture Governance
 - **DevSecOps & CI/CD:** GitLab CI, Jenkins, TeamCity, Automated Testing (Jest, Karma, Jasmine)
