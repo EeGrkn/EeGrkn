@@ -1,4 +1,4 @@
-# Hi there, I'm Emre Gürkan! 👋
+# Hi there, I'm Emre! 👋
 
 ## About Me 🚀
 
