@@ -4,7 +4,7 @@
 
 I'm a passionate **Enterprise IT Architect, Cloud Strategist & Tech Lead** with 15+ years of experience in **Kubernetes, OpenShift, Java/Spring Boot, Cloud-Native Architectures, and DevSecOps**. I love tackling complex enterprise challenges in heavily regulated sectors (FinTech, Banking, Federal Agencies), migrating legacy monoliths to the cloud, and leading cross-functional engineering teams to build resilient, secure solutions.
 
-- 🌱 Currently learning: **Advanced AI & LLM Enterprise Architectures**
+- 🌱 Currently: **Advanced AI & LLM Enterprise Architectures**
 - 🔭 Working on: **Enterprise Cloud Strategy, Zero-Trust Security & Platform Engineering in the FinTech sector**
 - 🤝 Contributing to: Open-source projects like **[Basalt](https://github.com/jesdga95/basalt)** 
 - 🌍 Languages: **Java, TypeScript, JavaScript, Node.js, SQL — as well as German, English, Turkish, elementary Spanish, and elementary Vulcan (`Vulkanisch`)**
