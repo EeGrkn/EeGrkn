@@ -6,6 +6,7 @@ I'm a passionate **Enterprise IT Architect, Cloud Strategist & Tech Lead** with 
 
 - 🌱 Currently learning: **Advanced AI & LLM Enterprise Architectures**
 - 🔭 Working on: **Enterprise Cloud Strategy, Zero-Trust Security & Platform Engineering in the FinTech sector**
+- 🤝 Contributing to: Open-source projects like **[Basalt](https://github.com/jesdga95/basalt)** (active contributor with merged PRs)
 - 🌍 Languages: **Java, TypeScript, JavaScript, Node.js, SQL — as well as German, English, Turkish, elementary Spanish, and elementary Vulcan (`Vulkanisch`)**
 - 📫 How to reach me: **emre@guerkan.net**
 - ⚡ Fun fact: **I co-authored an IEEE PERCOM research paper on ambient visualizations of context information — and I speak a little Vulcan!**
@@ -20,6 +21,10 @@ I'm a passionate **Enterprise IT Architect, Cloud Strategist & Tech Lead** with 
 - **AI & Emerging Tech:** AI / LLM Enterprise Integration
 
 ## Featured Projects & Architecture Highlights 💻
+
+### [Basalt](https://github.com/jesdga95/basalt) – Open Source Contributor
+
+Active contributor to **[jesdga95/basalt](https://github.com/jesdga95/basalt)** with multiple merged pull requests ([view my PRs](https://github.com)). Contributing features, improvements, and bug fixes to the open-source ecosystem alongside my enterprise architecture work.
 
 ### Project "Unity" – Core Banking Platform Merger (Deutsche Bank / Postbank)
 
