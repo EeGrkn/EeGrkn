@@ -22,10 +22,6 @@ I'm a passionate **Enterprise IT Architect, Cloud Strategist & Tech Lead** with 
 
 ## Featured Projects & Architecture Highlights 💻
 
-### [Basalt](https://github.com/jesdga95/basalt) – Open Source Contributor
-
-Active contributor to **[jesdga95/basalt](https://github.com/jesdga95/basalt)**. Contributing features, improvements, and bug fixes to the open-source ecosystem alongside my enterprise architecture work.
-
 ### Project "Unity" – Core Banking Platform Merger (Deutsche Bank / Postbank)
 
 **Project "Unity"** is a strategic large-scale IT target architecture and platform migration initiative built with **Kubernetes, Apigee API Gateways, and OAuth2**. This project demonstrates my ability to **lead distributed engineering teams and integrate mission-critical, high-security banking landscapes**.
