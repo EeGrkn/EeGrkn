@@ -15,7 +15,7 @@ I'm a passionate **Enterprise IT Architect, Cloud Strategist & Tech Lead** with 
 
 - **Cloud & Orchestration:** Kubernetes, OpenShift, Docker, Helm, AWS, Google Cloud (GCP), Firebase, Azure DevOps
 - **Backend & Microservices:** Java, Spring Boot, Node.js, C, C++, REST APIs, Microservices Architecture
-- **Frontend & Microfrontends:** TypeScript, JavaScript, Angular, React, Web Components
+- **Frontend & Microfrontends:** TypeScript, JavaScript, Angular, Lit, Web Components
 - **API Management & Security:** Apigee, OAuth2, Zero-Trust Security, Enterprise Architecture Governance
 - **DevSecOps & CI/CD:** GitLab CI, Jenkins, TeamCity, Automated Testing (Jest, Karma, Jasmine)
 - **AI & Emerging Tech:** AI / LLM Enterprise Integration
